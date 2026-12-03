@@ -12,6 +12,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.pam10.modeldata.DataSiswa
 import com.example.pam10.repositori.RepositoryDataSiswa
+import com.example.pam10.uicontorller.route.DestinasiDetail
 import kotlinx.coroutines.launch
 import retrofit2.Response
 import java.io.IOException
@@ -21,6 +22,7 @@ sealed interface StatusUIDetail {
     object Error : StatusUIDetail
     object Loading : StatusUIDetail
 }
+@RequiresExtension(extension = Build.VERSION_CODES.S, version = 7)
 class DetailViewModel(savedStateHandle: SavedStateHandle, private val repositoryDataSiswa: RepositoryDataSiswa):
     ViewModel() {
 
